@@ -276,8 +276,7 @@ async def create_order(payload: OrderCreate):
 
     order_id = str(uuid.uuid4())
     short_id = order_id.split("-")[0].upper()
-    handling = payload.handling_charge or 0
-    total_paise = (total_rupees + handling) * 100
+    total_paise = total_rupees * 100
 
     razorpay_order_id = None
     if payload.payment_method == "online":
@@ -307,7 +306,7 @@ async def create_order(payload: OrderCreate):
         "customer_phone": payload.customer_phone,
         "customer_address": payload.customer_address or "",
         "notes": payload.notes or "",
-        "amount": total_rupees + handling,
+        "amount": total_rupees,
         "amount_paise": total_paise,
         "handling_charge": handling,
         "currency": "INR",
@@ -329,7 +328,7 @@ async def create_order(payload: OrderCreate):
         f"🛵 Type: {payload.order_type.title()}\n"
         f"💳 Payment: {payload.payment_method.upper()}\n\n"
         f"🛒 Items:\n{items_text}\n\n"
-        f"💰 Subtotal: ₹{total_rupees}" + (f"\n📦 Handling: ₹{handling}" if handling > 0 else "\n📦 Handling: FREE") + f"\n💰 Total: ₹{total_rupees + handling}"
+        f"💰 Total: ₹{total_rupees}"
     )
     if payload.customer_address:
         tg_message += f"\n📍 Address: {payload.customer_address}"
