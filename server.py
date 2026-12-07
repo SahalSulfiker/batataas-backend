@@ -87,15 +87,15 @@ api_router = APIRouter(prefix="/api")
 # ===== STATIC DATA =====
 MENU = {
     "Signature": [
-        {"id": "chicken-loaded", "name": "Chicken Loaded Fries", "price": 180, "desc": "Crispy fries smothered with spicy chicken, cheese and sauces.", "image": "https://bataatas.in/images/chicken loaded fries.jpg"},
+        {"id": "chicken-loaded", "name": "Classic Chicken Loaded Fries", "price": 180, "desc": "Crispy fries smothered with spicy chicken, cheese and sauces.", "image": "https://bataatas.in/images/chicken loaded fries.jpg"},
+        {"id": "nashville-loaded", "name": "Nashville Chicken Loaded Fries", "price": 180, "desc": "Fries loaded with Nashville-style hot chicken, cheese and sauces.", "image": "https://bataatas.in/images/chicken loaded fries.jpg"},
         {"id": "sausage-loaded", "name": "Sausage Loaded Fries", "price": 200, "desc": "Loaded with juicy sausages, cheese, and smoky sauces.", "image": "https://bataatas.in/images/sausage loaded fries.jpeg"},
-        {"id": "machos", "name": "Machos", "price": 210, "desc": "Nacho-style loaded fries — cheesy, crunchy, irresistible.", "image": "https://bataatas.in/images/machos.jpeg"},
-        {"id": "beef-smash-loaded", "name": "Smash Beef Loaded Fries", "price": 230, "desc": "Smashed beef, melted cheese and signature sauce over fries.", "image": "https://bataatas.in/images/beef loaded fries.jpeg"},
-        {"id": "hell-fire", "name": "Hell Fire", "price": 399, "desc": "4 spicy Hot Wings + 4 crispy Hot Strips, served with golden, crunchy fries.", "image": "https://bataatas.in/images/hell-fire.jpg"},
+        {"id": "machos", "name": "Nachos", "price": 210, "desc": "Nacho-style loaded fries — cheesy, crunchy, irresistible.", "image": "https://bataatas.in/images/machos.jpeg"},
+        {"id": "hell-fire", "name": "Hell Fire Combo", "price": 399, "desc": "4 spicy Hot Wings + 4 crispy Hot Strips, served with golden, crunchy fries.", "image": "https://bataatas.in/images/hell-fire.jpg"},
     ],
     "Snacks": [
         {"id": "exotic-fries", "name": "Exotic French Fries", "price": 80, "desc": "Golden, crispy fries served with your favorite dipping sauce.", "image": "https://bataatas.in/images/exotic french.jpeg"},
-        {"id": "cheesy-fries", "name": "Cheesy French Fries", "price": 135, "desc": "Crispy fries loaded with molten cheese and dipping sauce.", "image": "https://bataatas.in/images/cheesy fries.jpeg"},
+        {"id": "cheesy-fries", "name": "Cheesy French Fries", "price": 115, "desc": "Crispy fries loaded with molten cheese and dipping sauce.", "image": "https://bataatas.in/images/cheesy fries.jpeg"},
         {"id": "peri-fries", "name": "Peri Peri French Fries", "price": 90, "desc": "Golden fries tossed in fiery peri peri seasoning.", "image": "https://bataatas.in/images/peri peri fries.jpg"},
     ],
     "Bites": [
@@ -103,10 +103,8 @@ MENU = {
         {"id": "peri-wings", "name": "Peri Wings", "price": 150, "desc": "Spicy peri peri wings — a fiery combo you can't resist.", "image": "https://bataatas.in/images/new peri wings.jpg"},
     ],
     "Fried Chicken": [
-        {"id": "fc-2pc", "name": "2 Piece Fried Chicken", "price": 160, "desc": "Two pieces of golden, juicy hand-breaded fried chicken.", "image": "https://bataatas.in/images/2pcs.jpeg"},
         {"id": "fc-5pc", "name": "5 Piece Fried Chicken", "price": 270, "desc": "Five pieces of golden, crunchy fried chicken to share.", "image": "https://bataatas.in/images/5pcs fried chckn.jpeg"},
         {"id": "fc-10pc", "name": "10 Piece Fried Chicken", "price": 520, "desc": "A full bucket of crispy golden fried chicken.", "image": "https://bataatas.in/images/10ocs.jpeg"},
-        {"id": "fc-20pc", "name": "20 Piece Fried Chicken", "price": 1020, "desc": "The ultimate feast — twenty pieces for the whole squad.", "image": "https://bataatas.in/images/20 piece fried chicken.jpg"},
     ],
     "Chicken Strips": [
         {"id": "cs-4pc", "name": "4 Piece Chicken Strips", "price": 160, "desc": "Tender, crispy chicken strips with dipping sauce.", "image": "https://bataatas.in/images/4pcs strips.jpeg"},
@@ -114,14 +112,14 @@ MENU = {
     ],
     "Burgers": [
         {"id": "zinger", "name": "Zinger Burger", "price": 150, "desc": "Crispy spiced chicken fillet with fresh lettuce and creamy mayo.", "image": "https://bataatas.in/images/zinger burger.jpg"},
-        {"id": "beef-smash", "name": "Beef Smash Burger", "price": 170, "desc": "Smashed beef patty, melted cheese and our signature sauce.", "image": "https://bataatas.in/images/new beef burger.jpg"},
     ],
     "Drinks": [
-        {"id": "lime-juice", "name": "Lime Juice", "price": 25, "desc": "Freshly squeezed lime juice — zesty and refreshing.", "image": "https://bataatas.in/images/lime juice.jpg"},
-        {"id": "mint-lime", "name": "Mint Lime Juice", "price": 30, "desc": "Cool mint meets zesty lime.", "image": "https://bataatas.in/images/new mint lime.jpg"},
+        {"id": "lime-juice", "name": "Lime Juice", "price": 35, "desc": "Freshly squeezed lime juice — zesty and refreshing.", "image": "https://bataatas.in/images/lime juice.jpg"},
+        {"id": "mint-lime", "name": "Mint Lime Juice", "price": 50, "desc": "Cool mint meets zesty lime.", "image": "https://bataatas.in/images/new mint lime.jpg"},
         {"id": "mango-juice", "name": "Mango Juice", "price": 70, "desc": "Thick, sweet, sun-ripened mango.", "image": "https://bataatas.in/images/mango juice.jpg"},
         {"id": "strawberry-juice", "name": "Strawberry Juice", "price": 70, "desc": "Fresh strawberries blended smooth.", "image": "https://bataatas.in/images/new stawberry.jpg"},
         {"id": "chikku-juice", "name": "Chikku Juice", "price": 70, "desc": "Creamy sapodilla shake — a tropical classic.", "image": "https://bataatas.in/images/chikku juice.jpg"},
+        {"id": "coconut-juice", "name": "Tender Coconut Juice", "price": 70, "desc": "Fresh, cool tender coconut.", "image": "https://bataatas.in/images/lime juice.jpg"},
         {"id": "passion-mojito", "name": "Passion Fruit Mojito", "price": 90, "desc": "Passion fruit, mint, lime — the ultimate refresher.", "image": "https://bataatas.in/images/passion fruit mojito.jpg"},
         {"id": "mint-mojito", "name": "Mint Lime Mojito", "price": 90, "desc": "Classic minty-lime mojito — cool, crisp, iconic.", "image": "https://bataatas.in/images/new mint mojito.jpg"},
         {"id": "blue-mojito", "name": "Blue Curaçao Mojito", "price": 90, "desc": "Tropical blue curaçao swirled with mint and lime.", "image": "https://bataatas.in/images/blue mojito new.png"},
@@ -135,7 +133,7 @@ MENU = {
         {"id": "peri-seasoning", "name": "Peri Peri Seasoning", "price": 10, "desc": "Extra peri peri punch for your fries.", "image": "https://bataatas.in/images/peri peri seasoning.jpg"},
         {"id": "cheese-slice", "name": "Cheese Slice", "price": 20, "desc": "Add a layer of melty cheese.", "image": "https://bataatas.in/images/cheese slice.jpg"},
         {"id": "extra-wings", "name": "Extra Wings", "price": 35, "desc": "Two extra peri peri wings on the side.", "image": "https://bataatas.in/images/wings.jpeg"},
-        {"id": "saver-shot", "name": "Saver Shot", "price": 10, "desc": "A blend of milk and cardamom.", "image": "https://bataatas.in/images/saver-shot.jpg"},
+        {"id": "saver-shot", "name": "Saver Shot", "price": 20, "desc": "A blend of milk and cardamom.", "image": "https://bataatas.in/images/saver-shot.jpg"},
     ],
 }
 BRANCHES = [
