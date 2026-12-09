@@ -90,12 +90,12 @@ MENU = {
         {"id": "chicken-loaded", "name": "Classic Chicken Loaded Fries", "price": 180, "desc": "Crispy fries smothered with spicy chicken, cheese and sauces.", "image": "https://bataatas.in/images/chicken loaded fries.jpg"},
         {"id": "nashville-loaded", "name": "Nashville Chicken Loaded Fries", "price": 180, "desc": "Fries loaded with Nashville-style hot chicken, cheese and sauces.", "image": "https://bataatas.in/images/chicken loaded fries.jpg"},
         {"id": "sausage-loaded", "name": "Sausage Loaded Fries", "price": 200, "desc": "Loaded with juicy sausages, cheese, and smoky sauces.", "image": "https://bataatas.in/images/sausage loaded fries.jpeg"},
-        {"id": "machos", "name": "Nachos", "price": 210, "desc": "Nacho-style loaded fries — cheesy, crunchy, irresistible.", "image": "https://bataatas.in/images/machos.jpeg"},
+        {"id": "machos", "name": "Machos", "price": 210, "desc": "Nacho-style loaded fries — cheesy, crunchy, irresistible.", "image": "https://bataatas.in/images/machos.jpeg"},
         {"id": "hell-fire", "name": "Hell Fire Combo", "price": 399, "desc": "4 spicy Hot Wings + 4 crispy Hot Strips, served with golden, crunchy fries.", "image": "https://bataatas.in/images/hell-fire.jpg"},
     ],
     "Snacks": [
         {"id": "exotic-fries", "name": "Exotic French Fries", "price": 80, "desc": "Golden, crispy fries served with your favorite dipping sauce.", "image": "https://bataatas.in/images/exotic french.jpeg"},
-        {"id": "cheesy-fries", "name": "Cheesy French Fries", "price": 115, "desc": "Crispy fries loaded with molten cheese and dipping sauce.", "image": "https://bataatas.in/images/cheesy fries.jpeg"},
+        {"id": "cheesy-fries", "name": "Cheesy French Fries", "price": 135, "desc": "Crispy fries loaded with molten cheese and dipping sauce.", "image": "https://bataatas.in/images/cheesy fries.jpeg"},
         {"id": "peri-fries", "name": "Peri Peri French Fries", "price": 90, "desc": "Golden fries tossed in fiery peri peri seasoning.", "image": "https://bataatas.in/images/peri peri fries.jpg"},
     ],
     "Bites": [
