@@ -88,7 +88,7 @@ api_router = APIRouter(prefix="/api")
 MENU = {
     "Signature": [
         {"id": "chicken-loaded", "name": "Classic Chicken Loaded Fries", "price": 180, "desc": "Crispy fries smothered with spicy chicken, cheese and sauces.", "image": "https://bataatas.in/images/chicken loaded fries.jpg"},
-        {"id": "nashville-loaded", "name": "Nashville Chicken Loaded Fries", "price": 180, "desc": "Fries loaded with Nashville-style hot chicken, cheese and sauces.", "image": "https://bataatas.in/images/chicken loaded fries.jpg"},
+        {"id": "nashville-loaded", "name": "Nashville Chicken Loaded Fries", "price": 180, "desc": "Fries loaded with Nashville-style hot chicken, cheese and sauces.", "image": "https://bataatas.in/images/nashville-loaded-fries.jpg"},
         {"id": "sausage-loaded", "name": "Sausage Loaded Fries", "price": 200, "desc": "Loaded with juicy sausages, cheese, and smoky sauces.", "image": "https://bataatas.in/images/sausage loaded fries.jpeg"},
         {"id": "machos", "name": "Machos", "price": 210, "desc": "Nacho-style loaded fries — cheesy, crunchy, irresistible.", "image": "https://bataatas.in/images/machos.jpeg"},
         {"id": "hell-fire", "name": "Hell Fire Combo", "price": 399, "desc": "4 spicy Hot Wings + 4 crispy Hot Strips, served with golden, crunchy fries.", "image": "https://bataatas.in/images/hell-fire.jpg"},
@@ -119,7 +119,7 @@ MENU = {
         {"id": "mango-juice", "name": "Mango Juice", "price": 70, "desc": "Thick, sweet, sun-ripened mango.", "image": "https://bataatas.in/images/mango juice.jpg"},
         {"id": "strawberry-juice", "name": "Strawberry Juice", "price": 70, "desc": "Fresh strawberries blended smooth.", "image": "https://bataatas.in/images/new stawberry.jpg"},
         {"id": "chikku-juice", "name": "Chikku Juice", "price": 70, "desc": "Creamy sapodilla shake — a tropical classic.", "image": "https://bataatas.in/images/chikku juice.jpg"},
-        {"id": "coconut-juice", "name": "Tender Coconut Juice", "price": 70, "desc": "Fresh, cool tender coconut.", "image": "https://bataatas.in/images/lime juice.jpg"},
+        {"id": "coconut-juice", "name": "Tender Coconut Juice", "price": 70, "desc": "Fresh, cool tender coconut.", "image": "https://bataatas.in/images/tender-coconut-juice.webp"},
         {"id": "passion-mojito", "name": "Passion Fruit Mojito", "price": 90, "desc": "Passion fruit, mint, lime — the ultimate refresher.", "image": "https://bataatas.in/images/passion fruit mojito.jpg"},
         {"id": "mint-mojito", "name": "Mint Lime Mojito", "price": 90, "desc": "Classic minty-lime mojito — cool, crisp, iconic.", "image": "https://bataatas.in/images/new mint mojito.jpg"},
         {"id": "blue-mojito", "name": "Blue Curaçao Mojito", "price": 90, "desc": "Tropical blue curaçao swirled with mint and lime.", "image": "https://bataatas.in/images/blue mojito new.png"},
